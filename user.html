@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User Reservation & Order</title>
+  <link rel="stylesheet" href="css/user.css">
+</head>
+<body>
+  <h1>Reservation & Order Form</h1>
+  
+  <form id="reservationForm">
+    <input type="text" id="name" placeholder="Your Name" required>
+    <input type="number" id="guests" placeholder="Number of Guests" required>
+    
+    <h2>Select Menu Items</h2>
+    <label><input type="checkbox" name="menu" value="Pizza"> Pizza</label><br>
+    <label><input type="checkbox" name="menu" value="Burger"> Burger</label><br>
+    <label><input type="checkbox" name="menu" value="Pasta"> Pasta</label><br>
+    <label><input type="checkbox" name="menu" value="Salad"> Salad</label><br>
+    <label><input type="checkbox" name="menu" value="Drinks"> Drinks</label><br>
+
+    <button type="submit">Submit Reservation & Order</button>
+  </form>
+
+  <!-- Success message -->
+  <div id="successMessage" class="hidden"></div>
+
+  <h2>My Reservations</h2>
+  <div id="myReservations"></div>
+
+  <button onclick="window.location.href='index.html'">Back to Home</button>
+
+  <script src="js/user.js"></script>
+</body>
+</html>
